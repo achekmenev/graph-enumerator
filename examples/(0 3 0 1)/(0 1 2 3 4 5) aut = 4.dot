@@ -1,0 +1,9 @@
+graph {
+	0 [shape=point]
+	1 [shape=point]
+	2 [shape=point]
+	3 [shape=point]
+	0 -- 1
+	2 -- 3
+	3 -- 3
+}

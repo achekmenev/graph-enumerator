@@ -1,0 +1,11 @@
+# C++ compiled output
+build/
+out/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.vs/

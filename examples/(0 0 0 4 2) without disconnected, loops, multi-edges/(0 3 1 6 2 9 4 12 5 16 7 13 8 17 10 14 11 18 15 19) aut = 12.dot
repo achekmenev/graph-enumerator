@@ -1,0 +1,18 @@
+graph {
+	0 [shape=point]
+	1 [shape=point]
+	2 [shape=point]
+	3 [shape=point]
+	4 [shape=point]
+	5 [shape=point]
+	0 -- 1
+	0 -- 2
+	0 -- 3
+	1 -- 4
+	1 -- 5
+	2 -- 4
+	2 -- 5
+	3 -- 4
+	3 -- 5
+	4 -- 5
+}

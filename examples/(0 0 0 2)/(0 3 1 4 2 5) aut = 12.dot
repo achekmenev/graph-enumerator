@@ -1,0 +1,7 @@
+graph {
+	0 [shape=point]
+	1 [shape=point]
+	0 -- 1
+	0 -- 1
+	0 -- 1
+}
